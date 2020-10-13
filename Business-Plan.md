@@ -5,4 +5,12 @@ This idea was conceived in our class while we were talking about what we should 
 
 How exactly will we find out what people want to eat for their upcoming meals? After that, how will we implement ways to offer food options based on preference, variability, and ways to suggest food from new different cultures? We must ask ourselves how we choose our own food options and how to apply it to others.
 
+External Opportunities
 
+
+
+Biographies here
+
+Part E
+
+Slogan here
