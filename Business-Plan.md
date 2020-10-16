@@ -17,4 +17,4 @@ Biographies here
 
 Part E
 
-Slogan here
+ChromeSum. Illumination in the tech world!!
