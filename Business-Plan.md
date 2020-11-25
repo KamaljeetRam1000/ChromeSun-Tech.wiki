@@ -15,6 +15,33 @@ We spread demos of our app on Twitter, Instagram, and Facebook. With a research 
 
 Biographies here
 
-Part E
+Our Objectives
+Objective: To create apps that increase the quality of life and can be used to aid people in their everyday lives. 
+	Key Results: 
+          To brainstorm 7 ideas for said application by the end of Q1
+          Research at least 30 other competing apps on the market and find out their strengths and weaknesses.
+          Brainstorming more ideas for said app to make it better than the rest.
+          Begin creating a prototype for the app. Estimated two quarters
+          Test prototype and make any improvements for it. 
+Objective: To find a location for us to showcase our apps
+	Key Results: 
+            Do research and find the top 10 conferences that have the most patrons.
+            Register for said conferences.
+            Have our app be seen by 1000 people. 
+Objective: Have our app go viral
+	Key Results: 
+            Make a social media presence.
+            Find our target audience.
+
+
+Measurements of Success
+       Stars next to key results that are met
+       Squares next to the ones that need work
+       X’s next to the objectives/key results not met.
+How to differentiate ourselves from our competitors.
+       Do research on competitors
+       Need to study them
+       Plan on making the app have meal options for breakfast, lunch, or dinner. 
+
 
 ChromeSum. Illumination in the tech world!!
