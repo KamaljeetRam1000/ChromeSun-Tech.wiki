@@ -1,4 +1,3 @@
-strategies
 Experimentation 
 The company will choose the best idea by having a discussion on which idea is the best.
      Then we have an experimental group. 
