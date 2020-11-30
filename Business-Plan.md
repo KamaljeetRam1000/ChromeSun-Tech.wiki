@@ -22,6 +22,15 @@ Larry's aspirations for his computer science career include app/software develop
 with teams he's working with for projects and enjoys it. Larry has experience working with many teams in a professional setting from various backgrounds. His most recent would be his past part-time job at milk tea shop called Sharetea. At Sharetea, he was 
 a shift leader and co manager for about half a year. Larry has a solid amount of leadership experience and looks forward to using that experience in his computer science endeavors.
 
+
+
+
+
+Kamaljeet Ram is the Chief Operating Officer of ChromeSun tech. She is a student. Her experience in leadership working on coding projects in community projects. She also has experience working on lab reports for her classes.  From that experience, she was able to gauge the strengths and weaknesses of her teammates and assign work catered to their abilities. Kamaljeet has made it her mission to increase productivity and to make sure that the workers at ChromeSun tech have their potential shine the brightest. 
+  
+
+
+
 Our Objectives
 Objective: To create apps that increase the quality of life and can be used to aid people in their everyday lives. 
 	Key Results: 
