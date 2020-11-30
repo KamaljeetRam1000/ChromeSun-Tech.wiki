@@ -2,7 +2,7 @@ Experimentation
 
 
 The company will choose the best idea by having a discussion on which idea is the best. These questions will have to be answered.
-   Then we have an experimental group. 
+   Then we have an experimental group test out the idea that we decided is the best.
 
    The pros and cons of each idea.
 
@@ -53,7 +53,7 @@ The experimental group will be the one to test the prototype and the control gro
 
     After the survey, each group will be interviewed to allow for more open discussion and thoughts on the product.
 
-We will then give the users of the app a card with some questions asking them to rate the app on a scale of 1 - 10.   
+We will then give the users of the app a card asking them to rate the app on a scale of 1 - 10.   
   
 
 
