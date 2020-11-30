@@ -1,7 +1,7 @@
 Experimentation 
 
 
-The company will choose the best idea by having a discussion on which idea is the best These questions will have to be answered.
+The company will choose the best idea by having a discussion on which idea is the best. These questions will have to be answered.
    Then we have an experimental group. 
 
    The pros and cons of each idea.
@@ -40,9 +40,21 @@ The experimental group will be the one to test the prototype and the control gro
     Will have to write down how many time a day they said they used it.
 
     At the end of the experiment, they will answer questions about the app on an online survey. 
+          How satisfied are you with the app?
+ 
+          How useful was this app?
+
+          Did the app help make decisions for you?
+
+          Did the app better the quality of life?
+
+          Did the app help you make decisions better.
+
 
     After the survey, each group will be interviewed to allow for more open discussion and thoughts on the product.
 
+We will then give the users of the app a card with some questions asking them to rate the app on a scale of 1 - 10. These questions are:  
+  
 
 
 There will be data recorded on the experimental group. 
@@ -55,16 +67,6 @@ There will be data recorded on the experimental group.
     Making a pie graph of the percentages of people who answered between 1-10
 
 
-We will then give the users of the app a card with some questions asking them to rate the app on a scale of 1 - 10. These questions are:  
-    How satisfied are you with the app?
-
-    How useful was this app?
-
-    Did the app help make decisions for you?
-
-    Did the app better the quality of life?
-
-    Did the app help you make decisions better.
 
 
 After we have created our first successful app:
