@@ -71,7 +71,7 @@ There will be data recorded on the experimental group.
 
 After we have created our first successful app:
 
-We will have to keep the momentum pushing by increasing the number of people that download the app by 10
+We will have to keep the momentum pushing by increasing the number of people that download the app by 10%.
 
 
 This will be done by doing research in the market demands and we will use the same strategy that we used for our first app except that we will have to 
