@@ -53,7 +53,7 @@ The experimental group will be the one to test the prototype and the control gro
 
     After the survey, each group will be interviewed to allow for more open discussion and thoughts on the product.
 
-We will then give the users of the app a card with some questions asking them to rate the app on a scale of 1 - 10. These questions are:  
+We will then give the users of the app a card with some questions asking them to rate the app on a scale of 1 - 10.   
   
 
 
