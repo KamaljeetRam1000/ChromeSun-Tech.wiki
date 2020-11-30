@@ -30,7 +30,7 @@ a shift leader and co manager for about half a year. Larry has a solid amount of
 
 
 
-Kamaljeet Ram is the Chief Operating Officer of ChromeSun tech. She is a student. Her experience in leadership working on coding projects in community projects. She also has experience working on lab reports for her classes.  From that experience, she was able to gauge the strengths and weaknesses of her teammates and assign work catered to their abilities. Kamaljeet has made it her mission to increase productivity and to make sure that the workers at ChromeSun tech have their potential shine the brightest. 
+Kamaljeet Ram is the Chief Operating Officer of ChromeSun tech. She is a student. Her experience in leadership working on coding projects in community projects. She also has experience in analytical think by working on lab reports for her science classes. She has obtained communication skills from taking a Communications class in college as she has experience giving speeches. From those experiences, she was able to gauge the strengths and weaknesses of her teammates and assign work catered to their abilities. Kamaljeet has made it her mission to increase productivity and to make sure that the workers at ChromeSun tech have their potential shine the brightest. 
   
 
 
