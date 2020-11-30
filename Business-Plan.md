@@ -14,6 +14,11 @@ We spread demos of our app on Twitter, Instagram, and Facebook. With a research 
 
 
 Biographies here
+Larry Nouv
+Larry is a 3rd year computer science student at California State University East Bay. He received his high school education from Castro Valley High School, and his associates in Computer Science at a local community college, Diablo Valley College.
+Larry's aspirations for his computer science career include app/software development, game development, data science, and possibly cyber security. His strengths include working seamlessly with a team and meeting deadlines. He loves to communicate 
+with teams he's working with for projects and enjoys it. Larry has experience working with many teams in a professional setting from various backgrounds. His most recent would be his past part-time job at milk tea shop called Sharetea. At Sharetea, he was 
+a shift leader and co manager for about half a year. Larry has a solid amount of leadership experience and looks forward to using that experience in his computer science endeavors.
 
 Our Objectives
 Objective: To create apps that increase the quality of life and can be used to aid people in their everyday lives. 
