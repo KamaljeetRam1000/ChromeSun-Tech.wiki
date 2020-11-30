@@ -76,21 +76,29 @@ We will again find 7 issues and narrow it down to one which problem addresses th
 
 
 
+Priorities
 
 
 The top priority hypotheses and the experiments will be the ones revolving around the experimentation of how well the application works with the people as it would provide good, constructive feedback on how to make the app better and to see what other options we should try. 
 
 
+
 It is important to test out our ideas to determine whether the ideas have positive influence on the people who will be testing it and we want to see which ideas help out the most people.
+
 
 
 This phase of production will also help out with the brainstorming phase of future projects. 
 
 
+
 Another priority we should take into is the marketing behind the apps as we need to have people actually purchasing/downloading our apps.
+
 
  
 To further the marketing of the app, we’ll need to hire PR and purchase ads so that the app will gain some traction.
+
+
+
 
 
 
