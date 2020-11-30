@@ -31,7 +31,14 @@ List three real people you would want in your team and give bios as to why you c
 
 Bhavesh Patadiya would work great in our team due to him having 8+ years of rich IT experience for an end to end software development life-cycle. He has a strong technical background and expertise in Blockchain Technology & Data Visualization. He currently works as Tech Lead with a keen interest in Mobile & Web Development with a specialization in Java and has outstanding professional experience working with Android, Spring framework.
 
+
+
 Next having Keyston Clay on our team would be great, because he would provide us with a seasoned engineer with over a decade of experience developing stand-alone websites, video streaming clients, as well as chat messaging systems. He's also an expertise with JavaScript, complex web applications and Android applications.
 
+
+
 Dea Corsi would be our Marketing expert, where she has experience as a marketer and she has soft skills such as communication skills as that is very important to have as our board member because we are going to have discussions. She also has a specialty in Database marketing and analytics which is important to have someone with those experiences as we need to prove the professionality of our company.
+
+
+
 
