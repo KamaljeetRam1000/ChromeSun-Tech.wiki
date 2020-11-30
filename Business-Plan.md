@@ -15,7 +15,7 @@ We spread demos of our app on Twitter, Instagram, and Facebook. With a research 
 
 Biographies here
 
-Larry Nouv
+Dustin is a 3rd year college student majoring in Computer Science at Cal State University of East Bay. He has experience in machine learning focusing on assistive systems with the goal to improve daily lives for people through the development of unique applications and intelligent algorithms that perform important visual perception tasks. Dustin is an executive in a company called ChromeSun-Tech, where the goal of the company is to provide a product that will assist people in their daily lives to eat throughout their day. Dustin’s personal strengths towards the company include analytical thinking, team chemistry, leadership in product innovation and personal relationships with customers.
 
 Larry is a 3rd year computer science student at California State University East Bay. He received his high school education from Castro Valley High School, and his associates in Computer Science at a local community college, Diablo Valley College.
 Larry's aspirations for his computer science career include app/software development, game development, data science, and possibly cyber security. His strengths include working seamlessly with a team and meeting deadlines. He loves to communicate 
