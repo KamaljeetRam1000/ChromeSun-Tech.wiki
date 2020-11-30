@@ -66,6 +66,7 @@ Objective: Create an app that has a 1% increase in the number of people who down
            Look for uncommon problems as this will reduce competition and increase sales. 
 
 
+
 Measurements of Success
 
        Stars next to key results that are met
@@ -83,6 +84,7 @@ How to differentiate ourselves from our competitors.
 
        We also plan on going after problems that are more difficult to solve but still doable. 
 
+       Another strategy we will be implementing is we will try to find a market that is not saturated with other companies competing in that market. 
 
 
 
