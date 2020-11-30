@@ -63,6 +63,19 @@ We will then give the users of the app a card with some questions asking them to
     Did the app help you make decisions better.
 
 
+After we have created our first successful app:
+
+We will have to keep the momentum pushing by increasing the number of people that download the app by 10
+
+
+This will be done by doing research in the market demands and we will use the same strategy that we used for our first app except that we will have to 
+
+find problems that other companies are not commonly addressed or not being addressed at all. 
+
+We will again find 7 issues and narrow it down to one which problem addresses the questions we will be discussing in projects. 
+
+
+
 
 
 The top priority hypotheses and the experiments will be the ones revolving around the experimentation of how well the application works with the people as it would provide good, constructive feedback on how to make the app better and to see what other options we should try. 
