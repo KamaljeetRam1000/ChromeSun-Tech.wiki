@@ -1,4 +1,6 @@
 Experimentation 
+
+
 The company will choose the best idea by having a discussion on which idea is the best These questions will have to be answered.
    Then we have an experimental group. 
 
@@ -19,6 +21,8 @@ The company will choose the best idea by having a discussion on which idea is th
    How long will it take to create the app?
 
    How much will it cost to test this idea?
+
+
 
 After the best idea is chosen, we need to create the prototype for the app within 6 months… 
    We will create a prototype by first making some pseudocode of the algorithm for the app.
