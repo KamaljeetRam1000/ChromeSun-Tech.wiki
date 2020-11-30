@@ -78,6 +78,7 @@ Measurements of Success
 
 
 How to differentiate ourselves from our competitors.
+
        We plan on looking into problems that are common amongst the people and addressed uncommonly by our competitors.
 
        We also plan on going after problems that are more difficult to solve but still doable. 
