@@ -6,6 +6,7 @@ This idea was conceived in our class while we were talking about what we should 
 How exactly will we find out what people want to eat for their upcoming meals? After that, how will we implement ways to offer food options based on preference, variability, and ways to suggest food from new different cultures? We must ask ourselves how we choose our own food options and how to apply it to others.
 
 External Opportunities
+With our meal app, we can collaborate with other companies like UberEats and DoorDash.
 There are conventions that we managed to find to show case our product. Using our research team, we picked out two of the most popular conventions that are filled with a 1000+ people that go there. Decided to go to CES (Consumer Electronics Summit) to show our demo of this app that decides what you want to eat based on the user’s preferences. 
 Also decided to go to Mobile World Congress as it is a perfect event for those who are developing an application for phones. 
 
@@ -14,6 +15,9 @@ We spread demos of our app on Twitter, Instagram, and Facebook. With a research 
 
 
 Biographies here
+With our meal app, we can collaborate with other companies like UberEats and DoorDash.
+
+When it comes to donors we have received donations from a VC and some angel investors. 
 
 Dustin is a 3rd year college student majoring in Computer Science at Cal State University of East Bay. He has experience in machine learning focusing on assistive systems with the goal to improve daily lives for people through the development of unique applications and intelligent algorithms that perform important visual perception tasks. Dustin is an executive in a company called ChromeSun-Tech, where the goal of the company is to provide a product that will assist people in their daily lives to eat throughout their day. Dustin’s personal strengths towards the company include analytical thinking, team chemistry, leadership in product innovation and personal relationships with customers.
 
